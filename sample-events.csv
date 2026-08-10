@@ -1,0 +1,7 @@
+timestamp,phase,source,event
+2026-08-01T09:14:00Z,detect,SIEM,Alert: impossible-travel sign-in for user jdoe
+2026-08-01T09:15:32Z,,EDR,Suspicious PowerShell spawned on WKS-221
+2026-08-01T09:40:10Z,contain,SOC,Host WKS-221 isolated via EDR
+2026-08-01T10:05:00Z,,IAM,Reset credentials and revoked sessions for jdoe
+2026-08-01T11:20:45Z,eradicate,IR,Removed persistence (scheduled task) and malware binary
+2026-08-01T14:00:00Z,recover,IR,Host reimaged and returned to production
