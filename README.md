@@ -1,5 +1,7 @@
 # incident-timeline
 
+[![CI](https://github.com/1B05H1N/incident-timeline/actions/workflows/ci.yml/badge.svg)](https://github.com/1B05H1N/incident-timeline/actions/workflows/ci.yml)
+
 Build an incident timeline and response metrics from mixed event data.
 Normalizes timestamps from many formats, orders events, finds the largest gaps,
 and computes time-to-contain / -eradicate / -recover from optional phase tags.
